@@ -1,0 +1,15 @@
+SpeechRecognition
+pyttsx3
+pygame
+Pillow
+psutil
+wikipedia
+requests
+openai-whisper
+sounddevice
+numpy
+pyautogui
+pywhatkit
+beautifulsoup4
+lxml
+pyjokes
